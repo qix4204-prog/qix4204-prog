@@ -8,6 +8,8 @@ Currently:
 - Experimenting with AI-assisted workflows for research, writing, and automation
 
 Projects I'm starting with:
+- `github-repo-radar` — search GitHub repositories and rank them by popularity and recent activity
+- `mini-rag-notes` — a tiny local RAG-style search engine for Markdown notes using TF-IDF
 - `study-timer` — a small Pomodoro-style focus timer that records study sessions
 - `prompt-journal` — a simple CLI for saving and searching prompts and experiment notes
 
